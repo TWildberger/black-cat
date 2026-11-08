@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Black Cat</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="tabstrip" data-tauri-drag-region>
+      <div id="tabs" data-tauri-drag-region></div>
+      <button id="new-tab" class="icon" title="New tab (⌘T)" aria-label="New tab">+</button>
+    </div>
+
+    <div id="toolbar">
+      <button id="back" class="icon" title="Back (⌘[)" aria-label="Back">
+        <svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" /></svg>
+      </button>
+      <button id="forward" class="icon" title="Forward (⌘])" aria-label="Forward">
+        <svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" /></svg>
+      </button>
+      <button id="reload" class="icon" title="Reload (⌘R)" aria-label="Reload">
+        <svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3" /></svg>
+      </button>
+
+      <form id="address-form" autocomplete="off">
+        <span id="lock" title="Connection">
+          <svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" /><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" /></svg>
+        </span>
+        <input id="address" type="text" spellcheck="false" placeholder="Search DuckDuckGo or enter address" />
+      </form>
+
+      <div id="http-warning" hidden>
+        <span>HTTP blocked</span>
+        <button id="try-https">Try HTTPS</button>
+        <button id="allow-http" class="ghost">Allow</button>
+      </div>
+
+      <div id="shield" title="Black Cat Shield">
+        <svg viewBox="0 0 16 16"><path d="M8 1.5 2.5 3.5v4c0 3.2 2.3 5.8 5.5 7 3.2-1.2 5.5-3.8 5.5-7v-4z" /></svg>
+        <span id="shield-count">0</span>
+      </div>
+
+      <button id="burn" class="icon" title="Burn everything: close all tabs and wipe all site data (⌘⇧⌫)" aria-label="Burn everything">
+        <svg viewBox="0 0 16 16"><path d="M8 14.5c-2.8 0-4.5-1.9-4.5-4.3 0-2.6 2.2-3.9 2.5-6.7 1.6.9 2.6 2.4 2.6 3.9.6-.4 1-1.2 1.1-2 1.6 1.2 2.8 3 2.8 4.8 0 2.4-1.7 4.3-4.5 4.3z" /></svg>
+      </button>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

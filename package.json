@@ -1,0 +1,15 @@
+{
+  "name": "black-cat",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Black Cat — a lightweight, privacy-first browser prototype built on Tauri",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml && node --test tests/*.test.mjs",
+    "blocklist": "node scripts/update-blocklist.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

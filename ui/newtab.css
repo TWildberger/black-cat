@@ -1,0 +1,13 @@
+:root { color-scheme: dark; }
+html, body { margin: 0; height: 100%; background: #0e0e11; color: #e8e8ec; font: 14px/1.5 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+main { height: 100%; display: grid; place-content: center; justify-items: center; gap: 28px; padding: 16px; }
+.cat { width: 96px; height: 96px; color: #e8e8ec; }
+h1 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: 0.02em; }
+form { width: min(560px, 90vw); }
+input {
+  width: 100%; height: 46px; padding: 0 20px; border-radius: 999px;
+  border: 1px solid #2a2a31; background: #1a1a1f; color: inherit; font: inherit; outline: none;
+}
+input:focus { border-color: #b89cff; }
+ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: 0; padding: 0; list-style: none; color: #8b8b96; font-size: 12px; }
+li::before { content: "✓ "; color: #6fd39a; }
